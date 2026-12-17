@@ -42,3 +42,6 @@ services:
 
 volumes:
   pgdata:
+
+networks:
+  app.net:
